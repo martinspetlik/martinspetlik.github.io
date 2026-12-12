@@ -7,6 +7,8 @@ nav: true
 nav_order: 6
 ---
 
+I taught the following courses at the Technical University of Liberec (2020–2026):
+
 
 ## Computer Architecture
 **Lectures and seminars**

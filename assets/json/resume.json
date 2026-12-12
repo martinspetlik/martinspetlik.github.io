@@ -1,32 +1,46 @@
 {
   "basics": {
     "name": "Martin Špetlík",
-    "label": "Researcher, Lecturer",
+    "label": "Computing Engineer at CERN",
     "image": "",
-    "email": "spetlik.martin@seznam.cz",
+    "email": "spetlik.martin01@gmail.com",
     "url": "https://martinspetlik.github.io",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Liberec",
-      "countryCode": "CZ",
-      "region": "Czech Republic"
+      "city": "Geneva",
+      "countryCode": "CH",
+      "region": "Switzerland"
     },
     "profiles": [
       {
-        "network": "Twitter",
-        "username": "MartinSpetlik",
-        "url": "https://twitter.com/MartinSpetlik"
+        "network": "LinkedIn",
+        "username": "martin-spetlik",
+        "url": "https://www.linkedin.com/in/martin-spetlik"
+      },
+      {
+        "network": "GitHub",
+        "username": "martinspetlik",
+        "url": "https://github.com/martinspetlik"
       }
     ]
   },
   "work": [
     {
+      "name": "CERN",
+      "position": "Computing Engineer (Project Graduate Programme)",
+      "url": "https://home.cern",
+      "startDate": "2026-10",
+      "endDate": "",
+      "summary": "Technology Department. Working on Monte Carlo-based tools for reliability and availability modelling of accelerator systems.",
+      "highlights": []
+    },
+    {
       "name": "Technical University of Liberec",
       "position": "Research Assistant",
       "url": "https://www.tul.cz",
       "startDate": "2023-09",
-      "endDate": "",
+      "endDate": "2026-09",
       "summary": "Working on research projects, teaching. Main focus areas: deep-learning-based surrogates, generative AI, multilevel Monte Carlo methods, and Kalman filters.",
       "highlights": ""
     },
@@ -146,28 +160,28 @@
       "role": "Principal Investigator",
       "summary": "Student Grant Scheme at the Technical University of Liberec (SGS-2025-3560).",
       "startDate": "2025",
-      "endDate": ""
+      "endDate": "2026"
     },
     {
       "name": "EURAD-2: European Partnership on Radioactive Waste Management",
       "role": "Research Team Member",
       "summary": "Grant Agreement ID 101166718, EURATOM-2023-RADIOWASTE-IBA (HORIZON EUROPE).",
       "startDate": "2024",
-      "endDate": ""
+      "endDate": "2026"
     },
     {
       "name": "Data-Driven Modeling of Bone Morphology and Mineral Density",
       "role": "Research Team Member",
       "summary": "Czech Science Foundation, Grant No. 24-10862S.",
       "startDate": "2024",
-      "endDate": ""
+      "endDate": "2026"
     },
     {
       "name": "System for continuous vadose zone monitoring and prediction of water level in deep aquifers",
       "role": "Research Team Member",
       "summary": "Technology Agency of the Czech Republic, SS06010280.",
       "startDate": "2023",
-      "endDate": ""
+      "endDate": "2026"
     },
     {
       "name": "Numerical Homogenization Using Deep Learning",
